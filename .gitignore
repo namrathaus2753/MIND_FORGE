@@ -1,0 +1,11 @@
+# Java build output and IDE files
+*.class
+out/
+build/
+target/
+.idea/
+*.iml
+.vscode/
+.DS_Store
+*.log
+# User progress is stored outside this repository in ~/.mindforge/
